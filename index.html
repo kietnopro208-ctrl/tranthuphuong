@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Ngành Cô Giáo</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff5f7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff9a8b, #ff6a88);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .avatar {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            margin-top: 20px;
+            box-shadow: 0 0 25px rgba(255,255,255,0.7);
+        }
+
+        .name {
+            margin-top: 15px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .class {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: white;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #ff4d6d;
+            font-weight: bold;
+        }
+
+        section {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 15px;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #ff4d6d;
+        }
+
+        ul li {
+            margin: 10px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #ff6a88;
+            color: white;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 768px){
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Ngành Cô Giáo</h1>
+    <p>Truyền cảm hứng - Dẫn dắt tương lai</p>
+
+    <img class="avatar" src="https://i.postimg.cc/cCTc1WTm/att-xg-TO0Spm-Mlw-N0R34b-Xs-QJynb-DAj-Mh9FGk-JO77d84OM.jpg">
+
+    <div class="name">Trần Thu Phương</div>
+    <div class="class">Lớp 12C1</div>
+</header>
+
+<nav>
+    <a href="#gioithieu">Giới thiệu</a>
+    <a href="#lydo">Lý do</a>
+    <a href="#tieuchi">Tiêu chí</a>
+</nav>
+
+<section id="gioithieu">
+    <div class="grid">
+        <div class="card">
+            <img src="https://i.postimg.cc/cCTc1WTm/att-xg-TO0Spm-Mlw-N0R34b-Xs-QJynb-DAj-Mh9FGk-JO77d84OM.jpg">
+        </div>
+        <div class="card">
+            <h2>Giới thiệu</h2>
+            <p>
+                Nghề giáo viên là một trong những nghề cao quý nhất trong xã hội. 
+                Người giáo viên không chỉ truyền đạt kiến thức mà còn định hướng, 
+                giáo dục nhân cách và giúp học sinh phát triển toàn diện.
+            </p>
+            <p>
+                Trong xã hội hiện đại, giáo viên đóng vai trò quan trọng trong việc 
+                xây dựng thế hệ tương lai có tri thức, đạo đức và trách nhiệm.
+            </p>
+            <p>
+                Lựa chọn ngành sư phạm không chỉ là chọn một công việc mà còn là chọn 
+                một sứ mệnh ý nghĩa đối với cộng đồng.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="lydo">
+    <div class="grid">
+        <div class="card">
+            <h2>Vì sao tôi thích ngành này?</h2>
+            <ul>
+                <li><b>Truyền đạt kiến thức:</b> Giúp học sinh tiến bộ mỗi ngày.</li>
+                <li><b>Ý nghĩa xã hội:</b> Góp phần xây dựng tương lai đất nước.</li>
+                <li><b>Niềm vui công việc:</b> Môi trường học đường tích cực, năng động.</li>
+            </ul>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350">
+        </div>
+    </div>
+</section>
+
+<section id="tieuchi">
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644">
+        </div>
+        <div class="card">
+            <h2>Tiêu chí chọn ngành</h2>
+            <ul>
+                <li>Yêu thích giảng dạy</li>
+                <li>Kiên nhẫn và trách nhiệm</li>
+                <li>Giao tiếp tốt</li>
+                <li>Mong muốn công việc ổn định</li>
+                <li>Tinh thần học hỏi không ngừng</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 | Web của bạn 😎
+</footer>
+
+</body>
+</html>
